@@ -1,0 +1,47 @@
+{
+  "candidateId": "c0aab541-53ad-43e6-bc8c-518c81085426",
+  "projectId": "ds-git-design-system",
+  "runId": "7f7d9a3b-b3b1-41f2-a39e-a181a8fd0396",
+  "conversationId": "669e633d-5d93-4049-ac71-970fa5bdad07",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782092321239
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 11586,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 10092,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4379,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 4115,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 10675,
+      "copied": true
+    }
+  ]
+}
